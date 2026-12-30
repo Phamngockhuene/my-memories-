@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://4jo5s0pr35nx"]
+
+[ext_resource type="Script" uid="uid://bsb0w5bj3tbbv" path="res://nhan_vat.gd" id="1_mklf1"]
+[ext_resource type="Script" uid="uid://5p2awllgfjuw" path="res://phong.gd" id="1_muyqb"]
+[ext_resource type="Script" uid="uid://bspi6okw01vgv" path="res://tv.gd" id="2_lh2j1"]
+[ext_resource type="Script" uid="uid://ljs2oe3iydjb" path="res://noi_com.gd" id="3_k0pqu"]
+[ext_resource type="Script" uid="uid://cidwefmhwmn3g" path="res://meo_va_quat.gd" id="5_bpk0w"]
+[ext_resource type="Script" uid="uid://bq0qdgo23gu4q" path="res://am_thanh.gd" id="6_unxp5"]
+[ext_resource type="Script" uid="uid://bkl26q7gkenp4" path="res://them_tinh_nang.gd" id="7_f4avi"]
+[ext_resource type="Script" uid="uid://cpce2x1cmgr2a" path="res://mua.gd" id="8_rv6bf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6ox51"]
+size = Vector2(40, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mklf1"]
+size = Vector2(1152, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lh2j1"]
+size = Vector2(20, 648)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k0pqu"]
+size = Vector2(100, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_muyqb"]
+size = Vector2(50, 50)
+
+[node name="Phong" type="Node2D" unique_id=1439026272]
+script = ExtResource("1_muyqb")
+
+[node name="NhanVat" type="CharacterBody2D" parent="." unique_id=2054317667]
+position = Vector2(576, 324)
+motion_mode = 1
+script = ExtResource("1_mklf1")
+
+[node name="ColorRect" type="ColorRect" parent="NhanVat" unique_id=549404269]
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NhanVat" unique_id=280303751]
+shape = SubResource("RectangleShape2D_6ox51")
+
+[node name="TuongTren" type="StaticBody2D" parent="." unique_id=1814116367]
+position = Vector2(576, 10)
+
+[node name="ColorRect" type="ColorRect" parent="TuongTren" unique_id=1718846573]
+offset_left = -576.0
+offset_top = -10.0
+offset_right = 576.0
+offset_bottom = 10.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuongTren" unique_id=2014485355]
+shape = SubResource("RectangleShape2D_mklf1")
+
+[node name="TuongDuoi" type="StaticBody2D" parent="." unique_id=84186838]
+position = Vector2(576, 638)
+
+[node name="ColorRect" type="ColorRect" parent="TuongDuoi" unique_id=1529538063]
+offset_left = -576.0
+offset_top = -10.0
+offset_right = 576.0
+offset_bottom = 10.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuongDuoi" unique_id=1549195184]
+shape = SubResource("RectangleShape2D_mklf1")
+
+[node name="TuongTrai" type="StaticBody2D" parent="." unique_id=239592231]
+position = Vector2(10, 324)
+
+[node name="ColorRect" type="ColorRect" parent="TuongTrai" unique_id=836669882]
+offset_left = -10.0
+offset_top = -324.0
+offset_right = 10.0
+offset_bottom = 324.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuongTrai" unique_id=1573756160]
+shape = SubResource("RectangleShape2D_lh2j1")
+
+[node name="TuongPhai" type="StaticBody2D" parent="." unique_id=299248466]
+position = Vector2(1142, 324)
+
+[node name="ColorRect" type="ColorRect" parent="TuongPhai" unique_id=978162095]
+offset_left = -10.0
+offset_top = -324.0
+offset_right = 10.0
+offset_bottom = 324.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TuongPhai" unique_id=619162391]
+shape = SubResource("RectangleShape2D_lh2j1")
+
+[node name="TV" type="StaticBody2D" parent="." unique_id=2121919623]
+position = Vector2(576, 80)
+script = ExtResource("2_lh2j1")
+
+[node name="ColorRect" type="ColorRect" parent="TV" unique_id=962198859]
+offset_left = -50.0
+offset_top = -30.0
+offset_right = 50.0
+offset_bottom = 30.0
+color = Color(0, 0, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TV" unique_id=243094468]
+shape = SubResource("RectangleShape2D_k0pqu")
+
+[node name="BangNhiemVu" type="CanvasLayer" parent="." unique_id=1731175225]
+
+[node name="Label" type="Label" parent="BangNhiemVu" unique_id=1675997890]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="NoiCom" type="StaticBody2D" parent="." unique_id=2122938487]
+position = Vector2(150, 550)
+script = ExtResource("3_k0pqu")
+
+[node name="ColorRect" type="ColorRect" parent="NoiCom" unique_id=1837803085]
+offset_left = -25.0
+offset_top = -25.0
+offset_right = 25.0
+offset_bottom = 25.0
+color = Color(1, 0.11144853, 0.34826994, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NoiCom" unique_id=372195470]
+shape = SubResource("RectangleShape2D_muyqb")
+
+[node name="MeoVaQuat" type="Node2D" parent="." unique_id=123503577]
+script = ExtResource("5_bpk0w")
+
+[node name="AmThanh" type="Node" parent="." unique_id=1348331773]
+script = ExtResource("6_unxp5")
+
+[node name="ThemTinhNang" type="Node2D" parent="." unique_id=1056468729]
+script = ExtResource("7_f4avi")
+
+[node name="Mua" type="Node2D" parent="." unique_id=1776632228]
+script = ExtResource("8_rv6bf")
